@@ -1,0 +1,8 @@
+customtkinter>=5.2.0
+# mediapipe 0.10.21 needs NumPy 1.x; OpenCV 4.13+ wheels often require NumPy 2 — stay below 4.12 for venv installs
+numpy>=1.24.0,<2.0
+opencv-python>=4.8.0,<4.12.0
+cvzone>=1.6.1
+# cvzone uses legacy mp.solutions — removed from mediapipe 0.10.30+ PyPI wheels
+mediapipe>=0.10.9,<0.10.30
+tkinterdnd2>=0.4.0

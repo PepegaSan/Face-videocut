@@ -1,0 +1,19 @@
+{
+  "lang": "en",
+  "buffer_sec": 0.5,
+  "frame_stride": 5,
+  "min_detection_con": 0.5,
+  "render_preset": "YouTube - 1080p",
+  "output_dir": "",
+  "console_expanded": true,
+  "resolve_exe": "",
+  "resolve_scripting_modules": "",
+  "resolve_fusionscript_dll": "",
+  "detection_preset": "balanced",
+  "model_selection": 1,
+  "detect_max_width": 0,
+  "include_body_without_face": false,
+  "body_after_no_face_sec": null,
+  "main_window_geometry": "",
+  "settings_window_geometry": ""
+}

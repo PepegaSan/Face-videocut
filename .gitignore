@@ -1,0 +1,19 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+design_kit/
+github_kit/
+Davinci API start/
+
+videocut_config.json
+*.log
+.vscode/
+.idea/
