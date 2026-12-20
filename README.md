@@ -63,4 +63,4 @@ If the built EXE crashes on import (missing MediaPipe / OpenCV / Tcl pieces), ex
 
 ## License
 
-MIT
+This project is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
